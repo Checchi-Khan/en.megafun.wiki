@@ -1,0 +1,2 @@
+When a kitten’s owner passed away, she couldn’t let go. The kitten would stay all day long at her old lady’s grave. Keli Keningau Prayitno, 28 years old, who used to passed by the plase every day he noticed the cat and felt bad for her so he decided to adopt her and help her move on. However that didn’t last long as the cat continued going everyday at her former owner’s grave. 
+[http://en.megafun.vn/heartbroken-cat-has-spent-1-year-crying-next-to-his-owners-grave/](http://en.megafun.vn/heartbroken-cat-has-spent-1-year-crying-next-to-his-owners-grave/)
