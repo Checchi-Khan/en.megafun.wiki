@@ -1,0 +1,4 @@
+It is very heartbreaking to watch unprotected animals sick and not able to take care of themselves, however thankfully there are still people who want and are willing to help.
+
+Nikki Martinez is one of these good samaritans, who rescued a little Siamese cat. The kitten was in a terrible condition and with a very bad eyes infection. Nikki was willing to do anything to help the poor kitten.
+[http://en.megafun.vn/malnourished-cat-with-nasty-eye-infection-makes-amazing-transformation-after-being-rescued/](http://en.megafun.vn/malnourished-cat-with-nasty-eye-infection-makes-amazing-transformation-after-being-rescued/)
