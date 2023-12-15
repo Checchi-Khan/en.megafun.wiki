@@ -1,0 +1,2 @@
+The six years old rescued PitBull Buba has a special love for kittens. It all started when his human mother got him from a shelter in Phoenix, Arizona when he was just 3 months old. One of her roomates was taking care a litter of kittens, that’s when Buba fell a strong connection with them. Finally, after 6 years of waiting, Pizzello surprised her mellow pit with his very own kitten.
+[http://en.megafun.vn/adorable-rescued-pit-bull-adopts-a-kitty-as-his-own-daughter/](http://en.megafun.vn/adorable-rescued-pit-bull-adopts-a-kitty-as-his-own-daughter/)
