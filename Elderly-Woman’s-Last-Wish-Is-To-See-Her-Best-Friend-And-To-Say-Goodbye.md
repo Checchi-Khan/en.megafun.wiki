@@ -1,0 +1,2 @@
+Imgur shared the following photo with the caption:“Her dying wish was to see her best friend Oliver the cat one last time to say goodbye.”It is visible in the photo that an elderly woman lies with a ginger cat on a hospital bed with them both appearing to be asleep.
+[http://en.megafun.vn/elderly-womans-last-wish-is-to-see-her-best-friend-and-to-say-goodbye/](http://en.megafun.vn/elderly-womans-last-wish-is-to-see-her-best-friend-and-to-say-goodbye/)
