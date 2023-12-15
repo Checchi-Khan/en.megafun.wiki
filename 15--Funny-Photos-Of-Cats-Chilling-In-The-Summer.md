@@ -1,0 +1,2 @@
+Summer is this one season of the year that many people can’t wait to come, not only people but also cats. In summer there are so many activites and other intresting stuff to do with our people and friends, so do cats. They also have their own special way of enjoying the amazing weather.
+[http://en.megafun.vn/15-funny-photos-of-cats-chilling-in-the-summer-2/](http://en.megafun.vn/15-funny-photos-of-cats-chilling-in-the-summer-2/)
